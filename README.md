@@ -15,7 +15,7 @@ Both authors reviewed the full script, the speaker notes and the final recording
 ## Links
 
 - GitHub repository: https://github.com/dastan73502/quarkus-rest-presentation
-- YouTube recording: https://www.youtube.com/watch?v=VIDEO_ID
+- YouTube recording: https://youtu.be/nqeMd2_yAz8
 - PowerPoint (editable, with full speaker notes): [presentation.pptx](presentation.pptx) — https://github.com/dastan73502/quarkus-rest-presentation/blob/main/presentation.pptx
 - PDF copy (optional): [presentation.pdf](presentation.pdf)
 
